@@ -1,17 +1,78 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><title>Code secret</title></head>
+<head>
+<meta charset="utf-8">
+<title>Code secret</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #111; /* fond sombre pour le neon */
+    font-family: Arial, sans-serif;
+  }
+
+  h1 {
+    color: #ff00ff; /* rose flashy/neon */
+    font-size: 3em;
+    text-shadow:
+      0 0 5px #ff00ff,
+      0 0 10px #ff00ff,
+      0 0 20px #ff00ff,
+      0 0 40px #ff00ff;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  input {
+    padding: 15px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    border: none;
+    width: 250px;
+    margin-bottom: 20px;
+    outline: none;
+  }
+
+  button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    border: none;
+    background: #ff00ff;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+    transition: all 0.2s;
+  }
+
+  button:hover {
+    box-shadow: 0 0 20px #ff00ff, 0 0 40px #ff00ff;
+    transform: scale(1.05);
+  }
+</style>
+</head>
 <body>
-  <div style="font-family:Arial;text-align:center;margin-top:50px">
-    <input id="code" placeholder="Ton code..." />
-    <button id="btn">Valider</button>
-  </div>
+
+  <h1>What's the name of our sponsor ?</h1>
+
+  <input id="code" placeholder="Ton code..." />
+  <br>
+  <button id="btn">Valider</button>
+
   <script>
-    document.getElementById('btn').addEventListener('click', ()=> {
+    document.getElementById('btn').addEventListener('click', () => {
       const v = document.getElementById('code').value.trim();
-      if (v === 'MONCODE123') window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
-      else alert('Code incorrect');
+      if (v === 'GORIO') {
+        window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
+      } else {
+        alert('Code incorrect');
+      }
     });
   </script>
+
 </body>
 </html>
