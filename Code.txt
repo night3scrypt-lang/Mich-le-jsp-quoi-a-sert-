@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Code secret</title></head>
+<body>
+  <div style="font-family:Arial;text-align:center;margin-top:50px">
+    <input id="code" placeholder="Ton code..." />
+    <button id="btn">Valider</button>
+  </div>
+  <script>
+    document.getElementById('btn').addEventListener('click', ()=> {
+      const v = document.getElementById('code').value.trim();
+      if (v === 'MONCODE123') window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
+      else alert('Code incorrect');
+    });
+  </script>
+</body>
+</html>
